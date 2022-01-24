@@ -32,5 +32,5 @@
 </div>
 </details>
 # Eventloop Callstack WEB API 
-
+callstack last in first out
 # Micro macro tasks
