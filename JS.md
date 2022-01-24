@@ -32,14 +32,18 @@
 </div>
 </details>
 
-# Eventloop Callstack WEB API 
+# Eventloop Call stack Callback Queue WEB API 
 
 <details>
-<summary>Eventloop Callstack WEB API </summary>
+<summary>Eventloop Call stack Callback Queue WEB API </summary>
 <div>
-![]()
+
 <img src="https://raw.githubusercontent.com/YevhenShashnin/cheat_sheet/main/eventloopjs.png">
- callstack last in first out
+<p>Вначале выполняется весь синхронный код. В Callback Queue попадают события из WEB API. Из Callback Queue в Call stack попадают события, только если Call stack пустой. Eventloop все время находится в ожидании событий </p>
+<p>memory heap ???</p>
+<p><b>Call stack</b> first in - last out</p>
+<p><b>Callback queue</b> first in - first out</p>
+<p><b>WEB API</b> браузерные события</p>
  
 </div>
 </details>
