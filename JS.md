@@ -8,25 +8,25 @@
        <b>number</b> typeOf number. Целые и дробные.
     </li>
     <li>
-      <b>## bigint</b> typeOf bigint. Целые большие числа.
+      <b>bigint</b> typeOf bigint. Целые большие числа.
     </li>
     <li>
-       <b>## boolean</b> typeOf boolean.
+       <b>boolean</b> typeOf boolean.
     </li>
     <li>
-       <b>## string</b> typeOf string.
+       <b>string</b> typeOf string.
     </li>
     <li>
-       <b>## null</b> typeOf null. Неизвестное значение.
+       <b>null</b> typeOf null. Неизвестное значение.
     </li>
     <li>
-       <b>## undefined</b> typeOf undefined. Не присвоенное значение.
+       <b>undefined</b> typeOf undefined. Не присвоенное значение.
     </li>
     <li>
-       <b>## object</b> typeOf object. Сложные структуры данных.
+       <b>object</b> typeOf object. Сложные структуры данных.
     </li>
     <li>
-       <b>## symblol</b> typeOf symblol. Для уникальных идентификаторов.
+       <b>symblol</b> typeOf symblol. Для уникальных идентификаторов.
     </li>
   </ul>
 </div>
