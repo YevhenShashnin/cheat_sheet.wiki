@@ -1,10 +1,11 @@
 <details>
-<summary># Какие типы данных существуют в JavaScript?</summary>
+# Какие типы данных существуют в JavaScript?
+<summary>Какие типы данных существуют в JavaScript?</summary>
 <div>
  В Js 8 типов данных
   <ul>
     <li>
-       <b>## number</b> typeOf number. Целые и дробные.
+       <b>number</b> typeOf number. Целые и дробные.
     </li>
     <li>
       <b>## bigint</b> typeOf bigint. Целые большие числа.
