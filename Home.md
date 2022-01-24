@@ -1,5 +1,5 @@
-<details>
 # Какие типы данных существуют в JavaScript?
+<details>
 <summary>Какие типы данных существуют в JavaScript?</summary>
 <div>
  В Js 8 типов данных
