@@ -28,8 +28,9 @@
     <li>
        <b>## symblol</b> typeOf symblol. Для уникальных идентификаторов.
     </li>
-  
   </ul>
-  
 </div>
 </details>
+# Eventloop Callstack WEB API 
+
+# Micro macro tasks
