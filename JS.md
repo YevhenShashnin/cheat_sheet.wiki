@@ -31,14 +31,18 @@
   </ul>
 </div>
 </details>
+
 # Eventloop Callstack WEB API 
+
 <details>
 <summary>Eventloop Callstack WEB API </summary>
 <div>
  callstack last in first out
 </div>
 </details>
+
 # Micro macro tasks
+
 <details>
 <summary>Micro macro tasks</summary>
 <div>
