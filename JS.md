@@ -37,7 +37,8 @@
 <details>
 <summary>Eventloop Callstack WEB API </summary>
 <div>
-![](https://raw.githubusercontent.com/YevhenShashnin/cheat_sheet/main/eventloopjs.png)
+![]()
+<img src="https://raw.githubusercontent.com/YevhenShashnin/cheat_sheet/main/eventloopjs.png">
  callstack last in first out
  
 </div>
