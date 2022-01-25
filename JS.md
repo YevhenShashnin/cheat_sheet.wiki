@@ -56,12 +56,11 @@
  <p>Micro tascks - promises</p>
  <p>Macro tasks -  setTimeout, setInterval, setImmediate, requestAnimationFrame, I/O, UI rendering</p>
  <p>Сначала Event loop выполеняет все микро таски.После берет задачу из очереди макро и выполняет. После смотрит в микро и выполняет их если они там есть и так по кругу</p>
-`if(microTasks.length > 0) {
- do(microTasks)
-} else {
- do(makroTasks[0]
-}
+`if(microTasks.length > 0) {`
+ `do(microTasks)`
+`} else {`
+ `do(makroTasks[0]`
+`}`
 
-`
 </div>
 </details>
