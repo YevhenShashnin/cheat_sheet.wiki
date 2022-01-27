@@ -1,8 +1,7 @@
 ## Какие типы данных существуют в JavaScript?
 <details>
-<summary>Какие типы данных существуют в JavaScript?</summary>
+<summary>В Js 8 типов данных</summary>
 <div>
- В Js 8 типов данных
   <ul>
     <li>
        <b>number</b> typeOf number. Целые и дробные.
@@ -32,15 +31,14 @@
 </div>
 </details>
 
-# Eventloop Call stack Callback Queue WEB API 
+## Eventloop Call stack Callback Queue WEB API 
 
 <details>
-<summary>Eventloop Call stack Callback Queue WEB API </summary>
+<summary>Eventloop Call stack Callback Queue WEB API</summary>
 <div>
-
 <img src="https://raw.githubusercontent.com/YevhenShashnin/cheat_sheet/main/eventloopjs.png">
 <p>Вначале выполняется весь синхронный код. В Callback Queue попадают события из WEB API. Из Callback Queue в Call stack попадают события, только если Call stack пустой. Eventloop все время находится в ожидании событий </p>
-<p>memory heap ???</p>
+<p><b>memory heap</b>куча в которой хранятся объекты и функции</p>
 <p><b>Call stack</b> first in - last out</p>
 <p><b>Callback queue</b> first in - first out</p>
 <p><b>WEB API</b> браузерные события</p>
@@ -48,7 +46,7 @@
 </div>
 </details>
 
-# Micro macro tasks
+##  Micro macro tasks
 
 <details>
 <summary>Micro macro tasks</summary>
@@ -57,11 +55,10 @@
  <p>Macro tasks -  setTimeout, setInterval, setImmediate, requestAnimationFrame, I/O, UI rendering</p>
  <p>Сначала Event loop выполеняет все микро таски.После берет задачу из очереди макро и выполняет. После смотрит в микро и выполняет их если они там есть и так по кругу</p>
 
-`if(microTasks.length > 0) {`
- `do(microTasks)`
-`} else {`
- `do(makroTasks[0]`
-`}`
-
+<div>`if(microTasks.length > 0) {`</div>
+<div>  `do(microTasks)`</div>
+<div>`} else {`</div>
+<div> `do(makroTasks[0]`</div>
+<div>`}`</div>
 </div>
 </details>
