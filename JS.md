@@ -1,4 +1,4 @@
-# Какие типы данных существуют в JavaScript?
+## Какие типы данных существуют в JavaScript?
 <details>
 <summary>Какие типы данных существуют в JavaScript?</summary>
 <div>
